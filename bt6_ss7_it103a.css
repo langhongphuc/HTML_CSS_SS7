@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    padding: 20px;
+}
+
+.card {
+    background: #ffffff;
+    width: 420px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-header h2 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.dangdieutri {
+    background: #f5c37a;
+    color: #7a4b00;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+p {
+    margin: 10px 0;
+    font-size: 15px;
+}
+
+.label {
+    margin-top: 16px;
+    font-weight: bold;
+}
+
+.progress {
+    width: 100%;
+    height: 10px;
+    background: #e5e5e5;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 14px;
+}
+
+.progress-bar {
+    width: 70%;
+    height: 100%;
+    background: linear-gradient(to right, #2ecc71, #27ae60);
+}
+
+.chumo {
+    color: #999;
+    font-size: 14px;
+}

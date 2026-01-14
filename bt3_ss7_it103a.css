@@ -1,0 +1,19 @@
+body {
+    width: 520px;
+    height: 590px;
+    border: 1px, solid, black;
+}
+
+.nhasinoibat {
+    color: #FF6600;
+}
+
+img {
+    width: 520px;
+    height: 350px;
+}
+
+h3 {
+    color: #1EFF29;
+    font-size: 24px;
+}

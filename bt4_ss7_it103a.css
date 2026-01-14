@@ -1,0 +1,21 @@
+body {
+    background-color: #F4F8F6;
+}
+
+.services {
+    text-align: center;
+}
+
+.service-box {
+    width: 250px;
+    padding: 15px;
+    margin: 10px;
+    border: 1px, solid, #ccc;
+    display: inline-block;
+    background-color: white;
+    border-radius: 6px;
+}
+
+h3 {
+    color: #1FCEFF;
+}
